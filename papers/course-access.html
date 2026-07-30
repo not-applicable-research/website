@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Bit of Everything, or Enough of the Right Things? — Not Applicable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="paper-page">
+
+<div class="wrap">
+
+  <a class="back-link" href="../index.html">&larr; NOT APPLICABLE</a>
+
+  <article class="paper-body">
+    <header class="paper-hero">
+      <div class="paper-hero-top">
+        <p class="eyebrow">Paper 04 &middot; Higher Ed Policy</p>
+        <svg class="paper-stamp" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="var(--stamp)" stroke-width="2.5"/>
+          <circle cx="60" cy="60" r="44" fill="none" stroke="var(--stamp)" stroke-width="1.2" stroke-dasharray="2 3"/>
+          <text x="60" y="55" text-anchor="middle" font-size="26" fill="var(--stamp)">N/A</text>
+          <text x="60" y="76" text-anchor="middle" font-size="7.5" fill="var(--stamp)" letter-spacing="1.5">APPROVED*</text>
+          <text x="60" y="86" text-anchor="middle" font-size="5.5" fill="var(--stamp-soft)" letter-spacing="0.5">*by nobody official</text>
+        </svg>
+      </div>
+      <h1>A Little Bit of Everything, or Enough of the Right Things?</h1>
+      <p class="byline">Course Access and a Strategic Path Forward for UC Berkeley Data Science Majors &middot; Nahee Jeong &middot; Data Science, UC Berkeley &middot; July 2026</p>
+      <a class="pdf-link" href="Jeong_A%20Little%20Bit%20of%20Everything%2C%20or%20Enough%20of%20the%20Right%20Things%3F.pdf" target="_blank" rel="noopener">Download the full PDF &darr;</a>
+    </header>
+
+    <div class="abstract-block">
+      <span class="label">Abstract</span>
+      As a UC Berkeley Data Science major who has personally felt locked out of the advanced AI/ML courses reserved for CS and EECS students, I set out to answer a practical question: does this restriction actually hurt DS majors on the job market? Drawing on the 2026 Berkeley course-access debate, current labor market research, and a review of six Summer 2026 data science internship postings, I argue that it largely does not. Employers overwhelmingly screen for statistical reasoning, data fluency, applied ML and LLM literacy, and communication, all of which the Berkeley DS curriculum already teaches, rather than the deep-learning systems coursework DS majors are denied. The paper closes with a six-part strategic playbook for turning the DS major's existing strengths into a competitive advantage in the data science job market.
+    </div>
+
+    <p class="keywords"><strong>Keywords:</strong> data science education; course access; labor market; internships; curriculum strategy</p>
+
+    <h2>1. Introduction: How I Got Here</h2>
+    <p>My path to becoming a data science major was anything but straightforward. I arrived at UC Berkeley undeclared, leaning toward legal studies or political science. Then, during my first semester, I stumbled into CS 10, an introductory computing course designed for non-CS majors, and immediately fell in love. I discovered that coding effectively serves as a medium for creativity, a way of giving shape to ideas I had not known how to articulate. Over the next two years, I worked tirelessly to catch up with peers who had arrived with years of prior programming experience and remained on track to declare the CS major&mdash;or at least so I thought.</p>
+    <p>Then arrived the notorious Comprehensive Review process. Under the newly implemented system, students apply to &ldquo;high-demand&rdquo; majors and wait as long as six months for a decision that may or may not be an acceptance. Given my particular timing, pursuing CS would have meant waiting roughly a year, during which I would have been locked out of every upper-division course reserved for declared CS, EECS, and DS majors. Faced with that reality, I made a pragmatic choice: I declared Data Science first, intending to use that enrollment status to access the courses I wanted to take.</p>
+    <p>What I did not expect was to fall in love with the backup plan. Data science, I came to discover, is not simply coding; it is the use of computation to make sense of the real world, a discipline in which writing, analysis, and mathematics are not peripheral but essential, and in which the deepest satisfaction comes from synthesizing material across fields into something meaningful. I was fortunate that the major I declared out of strategy turned out to be my genuine passion. Nevertheless, loving the field does not mean the major is free of structural problems. This paper concerns the most consequential of them, along with the more important question of what students like me can actually do in response.</p>
+
+    <h2>2. The Structural Problem: A One-Way Door Between DS and CS</h2>
+    <p>A recurring sentiment among Data Science majors is that there exists a notable asymmetry. CS and EECS majors at Berkeley can take most core Data Science courses or satisfy the same requirements through equivalent courses offered by other departments. As a result, it is common to see CS students double majoring in Data Science because the degree requirements overlap so extensively. The reverse is not quite true. Data Science majors are restricted from many of the advanced machine learning courses that the industry increasingly treats as central to the field, including CS 182 (Deep Learning), CS 185 (Reinforcement Learning), and CS 180 (Computer Vision). While they can reliably enroll in certain AI/ML courses such as CS 188 and CS 189, these courses are generally considered introductory and do not provide the same opportunities for specialization.</p>
+    <p>This tension surfaced publicly on the course forums this summer, when an anonymous student post, which received 78 likes and over 400 unique views, argued that deep learning, NLP, computer vision, and modern AI systems are no longer niche electives but the center of gravity of data science in both research and industry. The post warned that a degree without reliable access to these courses &ldquo;risks preparing students for only the most surface-level data roles.&rdquo;</p>
+    <p>The faculty responses were candid and, to some degree, fair. Professor DeNero acknowledged both the extraordinary demand for these courses and the faculty's genuine interest in expanding access, while emphasizing the practical constraints of instructional funding, course quality, and faculty workload. Granting every Data Science major unrestricted access, he explained, would likely require substantially reducing the size of the major itself. Given that Data Science is the largest major on campus, such a solution seems unlikely to be implemented anytime soon. As a mitigating step, 30 seats in CS 182 were allocated to Data Science majors for Fall 2026, and while I appreciate the effort, it still does not solve the underlying access problem.</p>
+    <p>Professor Adhikari offered a perspective that I found insightful. The Data Science student body is far more diverse than the CS-adjacent contingent that tends to dominate forum discussions. Among Data Science majors who had selected a Domain Emphasis by March, roughly 24% were in Business/Industrial Analytics, 20% in Economics, 14% in Applied Mathematics and Modeling, 10% in Cognition, and 6% in Computational Biology, with the remaining quarter distributed across many other emphases. Policy, she argued, must balance the needs of all these students rather than only those who hope to become ML engineers. She also noted that access restrictions run in both directions, albeit on a smaller scale. Non-Data Science students are effectively unable to enroll in Data 101 (Data Engineering) and Data 144 (Data Mining), and until recently, even some Data Science majors could not take Data 102 (Data, Inference, and Decisions) before their senior year.</p>
+    <p>Having served on course staff throughout my Berkeley career, I understand the operational realities behind these decisions. Expanding a course requires proportional course staff hiring that the university cannot currently fund, and shrinking the DS major would strain the budget even further, particularly in the current political climate, where federal research and university funding face sustained pressure. I do not think it is realistic to expect the university to resolve this anytime soon, and that is precisely what raises the question this paper cares about: given that the constraint is real and durable, what should a current Berkeley DS major do?</p>
+
+    <h2>3. Reframing the Question: What Does the Market Actually Ask of Us?</h2>
+    <p>The forum debate rests on an implicit assumption: that the path to a good tech industry outcome runs through CS 182 and CS 185, and that DS majors are therefore competing with CS majors on CS majors' terms and losing. The labor market evidence of 2026 tells a different and more encouraging story, in which the skills that dominate real data science hiring are largely the skills the Berkeley DS curriculum already teaches well, and the roles that demand deep learning systems coursework are, for the most part, not entry-level positions.</p>
+    <p>Three findings from current labor market research stand out. The first is that versatility beats narrow specialization. In a 2026 analysis of 827 data scientist job postings, 365 Data Science found that 57% of employers seek highly versatile professionals who span multiple skill categories rather than deep specialists in any single area (365 Data Science, 2026a, 2026b). Seen in this light, a curriculum that develops breadth across statistics, computation, domain knowledge, and communication is not simply a watered-down CS degree; rather, it aligns closely with the profile sought by a majority of employers in the study.</p>
+    <p>The second finding is that the technical core of the job lies in statistics, programming fluency, and applied ML literacy rather than model architecture design. The same 2026 research found that machine learning appeared in 69% of job postings, though overwhelmingly in the applied sense, while employer expectations have expanded to include cloud platforms, data engineering, and familiarity with generative AI. AWS certification now appears in roughly 20% of postings, and NLP-related skills rose sharply from 5% of postings in 2024 to 19% in 2025 (365 Data Science, 2026a). Hiring-side analyses similarly identify LLM and generative AI familiarity, along with MLOps awareness, as trends reshaping 2026 job descriptions (Treegarden, 2026). What unites these skills is that they are oriented toward application and integration, which means they can be built through projects rather than through gated coursework.</p>
+    <p>The third finding is that industry distinguishes between the roles of data scientists and ML engineers. As one 2026 hiring guide puts it, a data scientist is an expert in &ldquo;turning ambiguity into a decision,&rdquo; while an ML engineer owns production systems (Kore1, 2026; Tredence, 2026). The frontier modeling work covered in courses like CS 182 and CS 185 is often performed, at companies like Netflix, by research scientists with graduate training, and Netflix's experimentation and causal inference internships are explicitly PhD-targeted (Netflix, 2025). An undergraduate who lacks CS 182 is therefore not necessarily locked out of the roles for which undergraduates are typically hired. The broader outlook, meanwhile, remains strong: the U.S. Bureau of Labor Statistics projects employment of data scientists to grow by 34% from 2024 to 2034, far faster than average, with a median annual wage of $112,590 as of 2024 (U.S. Bureau of Labor Statistics, 2025).</p>
+
+    <h2>4. Market Evidence: What 2026 Internship Postings Actually Require</h2>
+    <p>Assertions about what employers want are easy to make, so I examined a set of publicly posted Summer 2026 data science internship descriptions spanning several company types, from big tech and enterprise AI to pharmaceuticals, consulting, and streaming, and paired them with aggregate internship requirement summaries from Coursera and ZipRecruiter. Table 1 summarizes what these postings explicitly require and, just as importantly, what they do not.</p>
+
+    <div class="table-wrap">
+      <table>
+        <caption>Table 1. What Summer 2026 data science internship postings explicitly require, and what they do not. Sources: Johnson &amp; Johnson (2026); TikTok (2026); Amazon (2026); C3 AI (2026); Ekimetrics (2026); Netflix (2025). Aggregate summaries: Coursera (2026); ZipRecruiter (2026).</caption>
+        <colgroup>
+          <col class="col-name">
+          <col class="col-required">
+          <col class="col-absent">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Posting (Summer 2026)</th>
+            <th>Explicitly required</th>
+            <th>Notably absent or optional</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Johnson &amp; Johnson: Data Science Intern</td>
+            <td>BS/MS in a quantitative discipline (CS, DS, Statistics, Engineering, Econ/Finance, OR); strong Python with evidence of clean code from projects or research; strong SQL, including joins, aggregations, and window functions; solid foundations in statistics and ML, with the ability to explain modeling choices, assumptions, and trade-offs; communication with technical and non-technical stakeholders</td>
+            <td>No deep learning frameworks are required, and no systems, architecture, or deployment coursework is named. DS is explicitly listed as a qualifying major alongside CS.</td>
+          </tr>
+          <tr>
+            <td>TikTok: Data Analyst Intern (Shop AMS Data Science)</td>
+            <td>Degree in a quantitative field (Math, Statistics, Engineering, or related); SQL plus one scripting language, with R or Python preferred; communication and cross-team collaboration; curiosity and insight extraction</td>
+            <td>Distributed computing (Hive/Hadoop) is listed as a plus rather than a requirement. No CS-specific coursework is named.</td>
+          </tr>
+          <tr>
+            <td>Amazon: 2026 Data Science Internship</td>
+            <td>Strong modeling skills; the ability to develop, automate, and run statistically grounded analytical models; data scripting in SQL, Python, or R; presenting findings to business partners</td>
+            <td>The posting is framed around statistical grounding and business communication rather than production engineering.</td>
+          </tr>
+          <tr>
+            <td>C3 AI: Data Science Intern</td>
+            <td>Prototyping in Python or R; a strong mathematical background in linear algebra, calculus, probability, and statistics; independence and teamwork</td>
+            <td>Scalable ML (MapReduce/streaming) is listed as experience rather than coursework. Mathematical depth is foregrounded over systems depth.</td>
+          </tr>
+          <tr>
+            <td>Ekimetrics: Data Science Intern (marketing analytics)</td>
+            <td>Statistical modeling, including regression, econometrics, and Bayesian methods; data cleaning across Python, R, SQL, and Excel; dashboards and client communication</td>
+            <td>There are no ML engineering or deep learning requirements. Domain fluency in marketing is the differentiator.</td>
+          </tr>
+          <tr>
+            <td>Netflix: Experimentation &amp; Causal Inference Intern</td>
+            <td>Research exposure to online experimentation and observational causal inference; R and/or Python; SQL; git; strong written and oral communication</td>
+            <td>The role is PhD-targeted, which is evidence that frontier roles are gated by graduate study rather than by undergraduate CS electives.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Three patterns emerge consistently across these postings, and each one challenges the stereotype of the &ldquo;blocked&rdquo; DS major.</p>
+
+    <h3>Statistics is named explicitly and repeatedly, while deep learning coursework is not.</h3>
+    <p>Every posting above requires statistical foundations: J&amp;J asks candidates to &ldquo;explain modeling choices, assumptions, and trade-offs,&rdquo; C3 AI wants linear algebra, calculus, probability, and statistics, Ekimetrics wants regression, econometrics, and Bayesian methods, and Amazon frames the entire internship around models that are, in its own words, &ldquo;statistically grounded.&rdquo; Not one of them requires deep learning architecture coursework. Aggregate guides confirm the pattern, finding that the most common internship requirements are Python or R, SQL, and a solid grasp of statistics and data analysis (Coursera, 2026; ZipRecruiter, 2026). This is precisely the territory of Data 140, Data 102, and the Statistics department courses that remain open to DS majors, suggesting that students can leverage the existing Berkeley DS curriculum to build the technical foundation these internships emphasize.</p>
+
+    <h3>SQL and data fluency are near-universal requirements that receive relatively little attention.</h3>
+    <p>J&amp;J specifies window functions, TikTok lists SQL before anything else, and Netflix expects SQL proficiency even in a PhD research internship. Depth in SQL, data cleaning, and data warehousing appears in essentially every posting, yet none of these skills depends on access to gated coursework. They are learnable through Data 101, personal projects, and sustained practice, which makes them among the highest-return, lowest-barrier investments available to any DS major.</p>
+
+    <h3>Communication is a stated technical requirement rather than a soft-skill afterthought.</h3>
+    <p>J&amp;J, TikTok, Amazon, and Netflix all explicitly require presenting analyses to technical and non-technical stakeholders. TikTok goes further still, asking for candidates with &ldquo;strong curiosity&rdquo; who are &ldquo;good at extracting insights from data.&rdquo; Skills frameworks for 2026 likewise treat communication, business understanding, and strategic thinking as co-equal with programming and machine learning (DASCA, 2026). The DS major's writing- and interpretation-heavy structure can feel like dilution when set beside a problem-set-heavy CS curriculum, but it matches in many ways the skills these employers are looking for.</p>
+
+    <h2>5. The Strategic Playbook: What a Berkeley DS Major Should Actually Do</h2>
+    <p>Everything above converges on a single conclusion: the best strategy is not to imitate a CS major while holding worse course access, but to become the strongest possible version of the kind of data scientist the market is actually seeking. Concretely, I would offer myself and my fellow DS majors the following six-part strategy.</p>
+
+    <h3>5.1 Turn Statistics into Your Competitive Advantage</h3>
+    <p>Data 140 and Data 102, which together cover probability, statistical inference, and decision making under uncertainty, map directly onto what many employers actually screen for: explaining modeling assumptions, designing valid experiments, and reasoning honestly about uncertainty. Supplement them with Statistics department courses in linear modeling, experimental design, and causal inference, then present this expertise explicitly as your edge on your resume and in interviews. A J&amp;J-style requirement to explain modeling choices and their trade-offs is fundamentally an inference problem rather than a neural network problem, and it rewards exactly the coursework this major already requires (Johnson &amp; Johnson, 2026).</p>
+
+    <h3>5.2 Claim Experimentation and Causal Inference as Your Specialty</h3>
+    <p>If there is a single subfield where the Berkeley DS curriculum has a distinctive advantage, it is experimentation. Netflix's data science organization describes its central work as experimentation, causal inference, and metric design, drawing on statistics, econometrics, and optimization (Netflix, 2025), and product data scientist roles across the industry, from Meta and Airbnb to Spotify, Pinterest, DoorDash, and LinkedIn, are built around the same core competency (Kore1, 2026; Lee, 2026; Tredence, 2026). As one interview guide puts it, &ldquo;the most important skill for product DS interviews&rdquo; is &ldquo;experiment design and metric definition,&rdquo; because candidates are routinely asked to define success metrics, design an A/B test, identify potential confounders, and reason through what to do if randomization is not possible (Lee, 2026). Build one substantial project in this area: design and analyze a real or simulated A/B test from end to end, complete with power analysis, guardrail metrics, and a written decision memo. Few undergraduate applicants, regardless of major, present this level of work.</p>
+
+    <h3>5.3 Build LLM-Era Applied Skills Through Passion Projects</h3>
+    <p>The fastest-growing skill demands are integration skills. Mentions of NLP rose from 5% to 19% of job postings, and familiarity with generative AI and LLMs is increasingly expected (365 Data Science, 2026a; Treegarden, 2026), yet the skills in question involve fine-tuning, retrieval pipelines, evaluation, and agentic tooling built on top of already deployed models. None of this requires CS 182; it requires Python fluency, an API key, and a well-executed project with a thoughtful writeup. Two or three polished LLM application projects are likely to demonstrate more immediately relevant experience than a deep learning theory course alone. Where seats do open, as with the CS 182 allocation for DS majors this fall, take them by all means, but treat them as a bonus rather than a prerequisite.</p>
+
+    <h3>5.4 Close the Two Cheap, Universal Gaps: SQL Depth and Cloud</h3>
+    <p>Advanced SQL, including window functions, query optimization, and data warehousing patterns, appears in nearly every posting and takes weeks&mdash;not semesters&mdash;to develop. Layer on a cloud certification as a self-directed, transcript-independent credential. AWS appears in roughly a fifth of data scientist job postings (365 Data Science, 2026a), and an AWS certification signals familiarity with modern data infrastructure and deployment without requiring additional systems coursework.</p>
+
+    <h3>5.5 Treat Your Domain Emphasis as a Specialization, Not a Checkbox</h3>
+    <p>The Domain Emphasis distribution that Professor Adhikari cited, weighted heavily toward business analytics, economics, cognition, and computational biology, mirrors where data science jobs actually exist: in tech, certainly, but also in healthcare, finance, retail, government, consulting, and policy (Founditgulf, 2026). A candidate who presents as DS plus Economics or DS plus Computational Biology becomes a more distinctive and legible fit for domain-specific roles than a generalist applicant, and consulting firms such as Ekimetrics offer internships built around domain expertise and statistics with little to no ML engineering content (Ekimetrics, 2026). Choose projects and electives that make your Domain Emphasis a defining part of your resume.</p>
+
+    <h3>5.6 Target the Right Titles and Stop Scoring Yourself Against the Wrong Ones</h3>
+    <p>Apply where the DS profile is the intended profile: product data scientist, decision scientist, experimentation and analytics roles, analytics-focused applied scientist positions, and analytics engineering. Do not measure yourself against ML engineer, which is fundamentally a software engineering role with a machine learning specialization, or against research scientist, which is typically a graduate-degree track (Kore1, 2026; Netflix, 2025; Tredence, 2026). This is the mistake I have been making as a DS major myself. Reframing the target is not settling; it is playing to the DS major's actual strengths and aiming at the majority of the market, the 57% of job postings seeking versatile, statistically grounded, communicative professionals (365 Data Science, 2026b), rather than the smaller segment of roles the Berkeley curriculum is less directly designed to serve.</p>
+
+    <h2>6. Conclusion</h2>
+    <p>The enrollment asymmetry between CS and DS at Berkeley is real, and I have felt it personally. Throughout my time at Berkeley, I have taken nearly every CS course available to DS majors, including computer security, because I worried that I might not have an edge against EECS and CS majors for the data science roles I wanted. The university's constraints are equally real, and waiting for them to resolve is not a career plan. Yet the evidence assembled here suggests that the anxiety running beneath the forum debates, including my own, is at least partly misdirected. The 2026 internship market does not ask undergraduates for deep-learning systems coursework; it asks for statistical rigor, data fluency, applied machine learning and LLM literacy, domain knowledge, and communication. That list reads almost line by line like a description of what the Berkeley DS major already teaches, together with a handful of self-directed investments that any of us could begin this week. We are not a downgraded version of the CS major. We are well positioned for the majority of the data science market, provided we build deliberately toward it instead of measuring ourselves against a gate we were never going to need to pass through.</p>
+
+    <h2>References</h2>
+    <ul class="refs">
+      <li>365 Data Science. (2026a, April 28). <em>Data scientist job market 2026: Analysis, trends, opportunities.</em> <a href="https://365datascience.com/career-advice/data-scientist-job-market/" target="_blank" rel="noopener">365datascience.com/career-advice/data-scientist-job-market</a></li>
+      <li>365 Data Science. (2026b, April 23). <em>Data scientist job outlook 2026: Trends, salaries, and skills.</em> <a href="https://365datascience.com/career-advice/career-guides/data-scientist-job-outlook-2025/" target="_blank" rel="noopener">365datascience.com/career-advice/career-guides/data-scientist-job-outlook-2025</a></li>
+      <li>Amazon. (2026). <em>2026 data science internship, United States</em> [Job posting]. Amazon Jobs. <a href="https://www.amazon.jobs/en/jobs/3144155/" target="_blank" rel="noopener">amazon.jobs/en/jobs/3144155</a></li>
+      <li>Bureau of Labor Statistics. (2025). <em>Data scientists: Occupational outlook handbook.</em> U.S. Department of Labor. <a href="https://www.bls.gov/ooh/math/data-scientists.htm" target="_blank" rel="noopener">bls.gov/ooh/math/data-scientists.htm</a></li>
+      <li>C3 AI. (2026). <em>Data science intern (Summer 2026)</em> [Job posting]. Built In San Francisco. <a href="https://www.builtinsf.com/job/data-science-intern-summer-2026/7074121" target="_blank" rel="noopener">builtinsf.com/job/data-science-intern-summer-2026</a></li>
+      <li>Coursera. (2026). <em>How to land a data science internship: Your 2026 guide.</em> <a href="https://www.coursera.org/articles/data-science-internship" target="_blank" rel="noopener">coursera.org/articles/data-science-internship</a></li>
+      <li>DASCA. (2026). <em>Essential skills for data science professionals in 2026 and beyond.</em> <a href="https://www.dasca.org/world-of-data-science/article/essential-skills-for-data-science-professionals-in-2026-and-beyond" target="_blank" rel="noopener">dasca.org/world-of-data-science/&hellip;essential-skills&hellip;</a></li>
+      <li>Ekimetrics. (2026). <em>Data science intern</em> [Job posting]. Glassdoor. <a href="https://www.glassdoor.com/Job/new-york-data-science-intern-jobs-SRCH_IL.0,8_IC1132348_KO9,28.htm" target="_blank" rel="noopener">glassdoor.com/&hellip;new-york-data-science-intern-jobs&hellip;</a></li>
+      <li>Founditgulf. (2026, May 25). <em>Data scientist job description: Role &amp; responsibilities.</em> <a href="https://www.founditgulf.com/career-advice/data-scientist-job-description/" target="_blank" rel="noopener">founditgulf.com/career-advice/data-scientist-job-description</a></li>
+      <li>Johnson &amp; Johnson. (2026). <em>Data science intern (Summer 2026)</em> [Job posting]. Teal. <a href="https://www.tealhq.com/job/data-science-intern_7ea1ac41457f00d91569664b91761d132df5d" target="_blank" rel="noopener">tealhq.com/job/data-science-intern&hellip;</a></li>
+      <li>Kore1. (2026). <em>Data scientist vs ML engineer: Which to hire (2026).</em> <a href="https://www.kore1.com/data-scientist-vs-ml-engineer/" target="_blank" rel="noopener">kore1.com/data-scientist-vs-ml-engineer</a></li>
+      <li>Lee, D. (2026, March 16). Product data scientist interview prep (2026): Skills, salary &amp; questions. <em>DataInterview.</em> <a href="https://www.datainterview.com/blog/product-data-scientist-interview-prep" target="_blank" rel="noopener">datainterview.com/blog/product-data-scientist-interview-prep</a></li>
+      <li>Netflix. (2025, December). <em>Experimentation &amp; causal inference intern, Summer 2026</em> [Job posting, JR37465]. Netflix Jobs.</li>
+      <li>TikTok. (2026). <em>Data analyst intern (TikTok Shop AMS data science), 2026 summer (BS/MS)</em> [Job posting]. Indeed. <a href="https://www.indeed.com/q-data-science-intern-2026-jobs.html" target="_blank" rel="noopener">indeed.com/q-data-science-intern-2026-jobs</a></li>
+      <li>Tredence. (2026, April 30). <em>Data science vs analytics vs AI vs ML vs data engineering (2026).</em> <a href="https://www.tredence.com/blog/data-science-vs-analytics-vs-ai-vs-ml-vs-data-engineering" target="_blank" rel="noopener">tredence.com/blog/data-science-vs-analytics-vs-ai-vs-ml-vs-data-engineering</a></li>
+      <li>Treegarden. (2026, March 12). <em>Data scientist job description template for 2026.</em> <a href="https://treegarden.io/blog/job-description-data-scientist-template/" target="_blank" rel="noopener">treegarden.io/blog/job-description-data-scientist-template</a></li>
+      <li>ZipRecruiter. (2026, June 28). <em>Data science intern jobs.</em> <a href="https://www.ziprecruiter.com/Jobs/Data-Science-Intern" target="_blank" rel="noopener">ziprecruiter.com/Jobs/Data-Science-Intern</a></li>
+    </ul>
+
+    <p class="endnote">Note on internal sources: student and faculty remarks from the Berkeley CDSS Ed forum (Summer 2026) are quoted or paraphrased from a semi-public course discussion board and are cited in text rather than in the reference list. Domain Emphasis statistics are as reported by faculty in that discussion.</p>
+  </article>
+
+</div>
+
+</body>
+</html>
